@@ -1,0 +1,18 @@
+
+.bgimage {
+    backgroundImage: url('../../../assets/fondPublic/lightMode.png'),
+    backgroundPosition: "center",
+    backgroundRepeat: "no-repeat",
+    backgroundSize: "cover",
+    height: "100%", 
+    width: "100%",
+  }
+
+.dark-mode .bgimage {
+    backgroundImage: url('../../../assets/fondPublic/darkMode.png'),
+    backgroundPosition: "center",
+    backgroundRepeat: "no-repeat",
+    backgroundSize: "cover",
+    height: "100%", 
+    width: "100%",
+}

@@ -1,0 +1,5 @@
+export const CAT_LIST_REQUEST = 'CAT_LIST_REQUEST';
+export const CAT_LIST_SUCCESS = 'CAT_LIST_SUCCESS';
+export const CAT_LIST_FAIL = 'CAT_LIST_FAIL';
+
+export const CAT_SELECT = 'CAT_SELECT';

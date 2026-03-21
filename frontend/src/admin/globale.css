@@ -1,0 +1,19 @@
+.rotate180{
+    transform: rotate(180);
+}
+.button-icon{
+    border: none;
+    background-color: transparent;
+}
+.button-th:hover{
+    cursor: pointer;
+}
+.voir_nourriture:hover{
+    background-color: darkgray;
+}
+.txt:hover{
+    cursor: pointer;
+}
+.btn_add:hover{
+    background-color: #000B08;
+}
